@@ -10,3 +10,4 @@
 </a>   <p align="center"> <a href="https://en.pronouns.page/@SugarCoatedBlood">
   <img src="https://github.com/THEHELLWEMADE/THEHELLWEMADE/blob/2522476524cb334ff596991a3fb449e6e723738e/536%20sin%20t%C3%ADtulo_20261209040344_edit_266683909590507.png" width="400">ㅤ 
 
+<p align="center"> <img src="https://github.com/THEHELLWEMADE/THEHELLWEMADE/blob/4d36de4b6eb7dd1fc3f9c4934c55a3b080cc3e09/538%20sin%20t%C3%ADtulo_20261209055943.png" width="900
