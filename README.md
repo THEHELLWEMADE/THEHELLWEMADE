@@ -19,3 +19,6 @@
  
 
 <p align="center"> ${\color{#250B26}\textsf{Decorate}}$ ㅤㅤ ${\color{#593951}\textsf{my}}$ ㅤㅤ ${\color{#71112C}\textsf{tree.}}$
+
+
+<p align="center"> ${\color{#71112C}\textsf{all images except separators are clickable, credits to mewocutter on tt}}$
