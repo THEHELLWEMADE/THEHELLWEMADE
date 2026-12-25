@@ -18,7 +18,7 @@
 
  
 
-<p align="center"> ${\color{#250B26}\textsf{My}}$ ㅤㅤ ${\color{#593951}\textsf{pronouns}}$ ㅤㅤ ${\color{#71112C}\textsf{page.}}$
+<p align="center"> ${\color{#250B26}\textsf{Extra}}$ ㅤㅤ  ${\color{#71112C}\textsf{stuff.}}$
 
 
 <p align="center"> ${\color{#71112C}\textsf{all images except separators are clickable, credits to mewocutter on tt}}$
